@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>05. Đường đi – TALETRIP Chùa Tam Chúc</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="duong-di" data-root="../">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Hero thống nhất từ ảnh đại diện Trang chủ -->
+    <section class="page-hero page-hero--duong-di">
+      <div class="page-hero__media media-fallback-host">
+        <img src="../assets/images/index/trang-chu-tam-chuc.jpg" alt="Toàn cảnh quần thể Chùa Tam Chúc – Hành trình đến miền di sản" class="page-hero__img" decoding="async" data-fallback-label="index/trang-chu-tam-chuc.jpg" />
+      </div>
+      <div class="page-hero__scrim"></div>
+      <div class="container">
+        <span class="page-hero__breadcrumb"><a href="../index.html" data-nav-link data-i18n="nav.home">Trang chủ</a> / 05 · Đường đi</span>
+        <h1 class="page-hero__title">HÀNH TRÌNH ĐẾN VỚI MIỀN ĐẤT TAM CHÚC</h1>
+        <p class="page-hero__lead">
+          Chùa Tam Chúc nằm trong Khu du lịch quốc gia Tam Chúc, thuộc phường Tam Chúc, tỉnh Ninh Bình. Đây là điểm đến nổi bật trong hành trình khám phá các di sản văn hóa và danh thắng khu vực phía Bắc.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5.1 Vị trí & Cổng vào Khu du lịch -->
+    <section class="content-section content-section--light">
+      <div class="container">
+        <div class="location-showcase reveal-item">
+          <div>
+            <div class="section-heading-block" style="margin-bottom:1.75rem;">
+              <span class="eyebrow">5.1 · Tọa độ di sản</span>
+              <h2 class="section-heading-block__title">Vị trí</h2>
+            </div>
+
+            <div class="location-cards-stack">
+              <article class="guide-card">
+                <h3 class="guide-card__title">Địa chỉ</h3>
+                <p class="guide-card__text">Khu du lịch quốc gia Tam Chúc, phường Tam Chúc, tỉnh Ninh Bình, Việt Nam.</p>
+              </article>
+              <article class="guide-card">
+                <h3 class="guide-card__title">Điểm nhận diện</h3>
+                <p class="guide-card__text">Hồ Lục Nhạc, Điện Tam Thế, Vườn Cột Kinh và Chùa Ngọc.</p>
+              </article>
+              <article class="guide-card">
+                <h3 class="guide-card__title">Đặc điểm</h3>
+                <p class="guide-card__text">Quần thể kiến trúc nằm giữa hồ nước, núi đá vôi và hệ thống hang động tự nhiên.</p>
+              </article>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=20.5641,105.8197"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--gold"
+              >Mở Chùa Tam Chúc trên Google Maps →</a>
+            </div>
+          </div>
+
+          <figure class="location-showcase__media media-fallback-host">
+            <img src="../assets/images/index/duong-di.jpg" alt="Cổng vào Khu du lịch quốc gia Chùa Tam Chúc" loading="lazy" decoding="async" data-fallback-label="index/duong-di.jpg" />
+            <figcaption>Cổng vào Khu du lịch quốc gia Tam Chúc – điểm khởi đầu hành trình khám phá quần thể di sản.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.2 Cách di chuyển (4 phương tiện kèm ảnh thực tế) -->
+    <section class="content-section content-section--cream">
+      <div class="container">
+        <div class="section-heading-block reveal-item">
+          <span class="eyebrow">5.2 · Phương tiện kết nối</span>
+          <h2 class="section-heading-block__title">Cách di chuyển</h2>
+        </div>
+
+        <div class="transport-grid reveal-item">
+          <article class="transport-card transport-card--visual">
+            <div class="transport-card__media media-fallback-host">
+              <img src="../assets/images/duong-di/01-xe-khach.jpg" alt="Xe khách tuyến Hà Nội – Ninh Bình" loading="lazy" decoding="async" data-fallback-label="01-xe-khach.jpg" />
+            </div>
+            <div class="transport-card__body">
+              <h3>XE KHÁCH</h3>
+              <p>Du khách từ Hà Nội có thể lựa chọn xe khách đi khu vực Ninh Bình, sau đó sử dụng taxi hoặc phương tiện địa phương để đến Tam Chúc.</p>
+            </div>
+          </article>
+
+          <article class="transport-card transport-card--visual">
+            <div class="transport-card__media transport-card__media--studio media-fallback-host">
+              <img src="../assets/images/duong-di/02-oto-ca-nhan.jpg" alt="Ô tô cá nhân di chuyển theo cao tốc Pháp Vân – Cầu Giẽ" loading="lazy" decoding="async" data-fallback-label="02-oto-ca-nhan.jpg" />
+            </div>
+            <div class="transport-card__body">
+              <h3>Ô TÔ CÁ NHÂN</h3>
+              <p>Có thể di chuyển theo tuyến cao tốc Pháp Vân – Cầu Giẽ và lựa chọn lối ra phù hợp để đến khu du lịch.</p>
+            </div>
+          </article>
+
+          <article class="transport-card transport-card--visual">
+            <div class="transport-card__media media-fallback-host">
+              <img src="../assets/images/duong-di/03-xe-may.jpg" alt="Di chuyển đường bộ bằng xe máy" loading="lazy" decoding="async" data-fallback-label="03-xe-may.jpg" />
+            </div>
+            <div class="transport-card__body">
+              <h3>XE MÁY</h3>
+              <p>Phù hợp với du khách yêu thích trải nghiệm đường bộ. Cần kiểm tra lộ trình, giấy tờ và tình hình giao thông trước khi xuất phát.</p>
+            </div>
+          </article>
+
+          <article class="transport-card transport-card--visual">
+            <div class="transport-card__media transport-card__media--studio media-fallback-host">
+              <img src="../assets/images/duong-di/04-xe-dien-du-lich.jpg" alt="Xe điện di chuyển trong Khu du lịch Tam Chúc" loading="lazy" decoding="async" data-fallback-label="04-xe-dien-du-lich.jpg" />
+            </div>
+            <div class="transport-card__body">
+              <h3>XE ĐIỆN TRONG KHU DU LỊCH</h3>
+              <p>Có thể sử dụng dịch vụ xe điện theo các tuyến phục vụ của khu du lịch để di chuyển giữa những khu vực tham quan.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.3 Hệ thống bản đồ du lịch tương tác (Leaflet + OpenStreetMap) -->
+    <section class="content-section content-section--light" id="ban-do-duong-di">
+      <div class="container">
+        <div class="section-heading-row reveal-item">
+          <div class="section-heading-block" style="margin-bottom:0;">
+            <span class="eyebrow">5.3 · Bản đồ tương tác</span>
+            <h2 class="section-heading-block__title">Bản đồ chỉ đường</h2>
+            <p class="section-heading-block__desc">
+              Chuyển giữa bản đồ kết nối vùng (5 điểm trung chuyển) và bản đồ các điểm chính trong quần thể Tam Chúc. Nhấn vào từng điểm để xem thông tin và mở chỉ đường Google Maps.
+            </p>
+          </div>
+
+          <div class="filter-bar filter-bar--light" role="group" aria-label="Chế độ hiển thị bản đồ">
+            <button type="button" class="filter-pill is-active" data-map-dataset="routeWaypoints" aria-pressed="true" data-i18n="map.modeRegional">Kết nối vùng (5)</button>
+            <button type="button" class="filter-pill" data-map-dataset="complexSpots" aria-pressed="false" data-i18n="map.modeComplex">Quần thể Tam Chúc (4)</button>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div class="map-sidebar" id="routeMapSidebar">
+            <h3 class="map-sidebar__title">Điểm mốc hành trình</h3>
+          </div>
+          <div id="routeMap" class="leaflet-canvas" aria-label="Bản đồ chỉ đường đến Khu du lịch Tam Chúc"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.4 Khám phá Tam Chúc theo hành trình & 5.5 Lưu ý -->
+    <section class="content-section content-section--dark">
+      <div class="container">
+        <div class="section-heading-block reveal-item">
+          <span class="eyebrow">5.4 · Lộ trình gợi ý</span>
+          <h2 class="section-heading-block__title">Khám phá Tam Chúc theo hành trình</h2>
+          <p class="section-heading-block__desc">Thứ tự tham quan trọn vẹn các không gian cảnh quan và điện thờ chính trong quần thể:</p>
+        </div>
+
+        <ol class="route-steps reveal-item">
+          <li class="route-step">
+            <span class="route-step__num">01</span>
+            <h3>Khu vực cổng và bến thuyền</h3>
+          </li>
+          <li class="route-step">
+            <span class="route-step__num">02</span>
+            <h3>Di chuyển qua hồ Lục Nhạc</h3>
+          </li>
+          <li class="route-step">
+            <span class="route-step__num">03</span>
+            <h3>Tham quan Đình Tam Chúc</h3>
+          </li>
+          <li class="route-step">
+            <span class="route-step__num">04</span>
+            <h3>Vườn Cột Kinh</h3>
+          </li>
+          <li class="route-step">
+            <span class="route-step__num">05</span>
+            <h3>Điện Quan Âm – Điện Pháp Chủ – Điện Tam Thế</h3>
+          </li>
+          <li class="route-step">
+            <span class="route-step__num">06</span>
+            <h3>Lên Chùa Ngọc ngắm toàn cảnh</h3>
+          </li>
+        </ol>
+
+        <div class="travel-notes-block reveal-item">
+          <span class="eyebrow">5.5 · An toàn &amp; Thuận tiện</span>
+          <h2 class="section-heading-block__title">Lưu ý khi di chuyển</h2>
+          <ul class="etiquette-list">
+            <li><span class="etiquette-num">•</span><span>Kiểm tra thời tiết trước chuyến đi.</span></li>
+            <li><span class="etiquette-num">•</span><span>Đi sớm để tránh đông vào mùa lễ hội.</span></li>
+            <li><span class="etiquette-num">•</span><span>Chuẩn bị giày dễ đi vì khu du lịch có diện tích rộng và có bậc đá.</span></li>
+            <li><span class="etiquette-num">•</span><span>Tuân thủ chỉ dẫn của ban quản lý khu du lịch.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="../js/data/content-vi.js" defer></script>
+  <script src="../js/data/content-en.js" defer></script>
+  <script src="../js/core/i18n.js" defer></script>
+  <script src="../js/core/layout.js" defer></script>
+  <script src="../js/core/navigation.js" defer></script>
+  <script src="../js/features/maps.js" defer></script>
+  <script src="../js/features/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

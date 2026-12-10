@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>07. Check-in – TALETRIP Chùa Tam Chúc</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="check-in" data-root="../">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero page-hero--check-in">
+      <div class="page-hero__media media-fallback-host">
+        <img src="../assets/images/index/trang-chu-tam-chuc.jpg" alt="Toàn cảnh quần thể Chùa Tam Chúc – Những góc nhìn đẹp" class="page-hero__img" decoding="async" data-fallback-label="index/trang-chu-tam-chuc.jpg" />
+      </div>
+      <div class="page-hero__scrim"></div>
+      <div class="container">
+        <span class="page-hero__breadcrumb"><a href="../index.html" data-nav-link data-i18n="nav.home">Trang chủ</a> / 07 · Check-in</span>
+        <h1 class="page-hero__title">NHỮNG GÓC NHÌN ĐẸP TẠI TAM CHÚC</h1>
+        <p class="page-hero__lead">
+          Tam Chúc sở hữu nhiều góc chụp ảnh ấn tượng, từ những công trình kiến trúc Phật giáo đồ sộ đến mặt hồ rộng lớn và núi đá vôi trùng điệp. Mỗi địa điểm mang đến một khung cảnh riêng, giúp du khách lưu giữ những khoảnh khắc đáng nhớ.
+        </p>
+      </div>
+    </section>
+
+    <!-- Masonry Gallery 6 địa điểm check-in (Nhấn vào mở Lightbox toàn màn hình) -->
+    <section class="content-section content-section--dark">
+      <div class="container">
+        <div class="section-heading-row reveal-item">
+          <div class="section-heading-block" style="margin-bottom:0;">
+            <span class="eyebrow">Thư viện góc nhìn</span>
+            <h2 class="section-heading-block__title">Sáu khung hình biểu tượng</h2>
+            <p class="section-heading-block__desc">Nhấn vào từng khung hình để xem toàn màn hình, phóng to chi tiết và chuyển đổi giữa các góc chụp.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Lọc góc chụp theo địa điểm" data-filter-group="checkinGallery">
+            <button type="button" class="filter-pill is-active" data-filter-value="all" aria-pressed="true" data-i18n="filter.all">Tất cả</button>
+            <button type="button" class="filter-pill" data-filter-value="architecture" aria-pressed="false" data-i18n="filter.architecture">Kiến trúc Phật giáo</button>
+            <button type="button" class="filter-pill" data-filter-value="landscape" aria-pressed="false" data-i18n="filter.landscape">Cảnh quan núi hồ</button>
+          </div>
+        </div>
+
+        <div class="checkin-masonry" id="checkinGallery">
+          <!-- 1. Điện Tam Thế -->
+          <article
+            class="checkin-card checkin-item--1 reveal-item"
+            tabindex="0"
+            role="button"
+            data-category="architecture"
+            data-lightbox-index="0"
+            data-lightbox-src="../assets/images/check-in/1-dien-tam-the.jpg"
+            data-lightbox-title="1. ĐIỆN TAM THẾ"
+            data-lightbox-desc="Công trình có quy mô lớn, kiến trúc mái nhiều tầng và không gian rộng mở. Gợi ý: Chụp từ phía trước điện để lấy toàn bộ kiến trúc làm điểm nhấn."
+          >
+            <div class="checkin-card__bg media-fallback-host">
+              <img src="../assets/images/check-in/1-dien-tam-the.jpg" alt="1. Điện Tam Thế" loading="lazy" decoding="async" data-fallback-label="1-dien-tam-the.jpg" />
+            </div>
+            <h3 class="checkin-card__title">1. ĐIỆN TAM THẾ</h3>
+            <p>Công trình có quy mô lớn, kiến trúc mái nhiều tầng và không gian rộng mở.</p>
+            <p class="checkin-card__tip"><strong>Gợi ý:</strong> Chụp từ phía trước điện để lấy toàn bộ kiến trúc làm điểm nhấn.</p>
+          </article>
+
+          <!-- 2. Vườn Cột Kinh -->
+          <article
+            class="checkin-card checkin-item--2 reveal-item"
+            tabindex="0"
+            role="button"
+            data-category="architecture"
+            data-lightbox-index="1"
+            data-lightbox-src="../assets/images/check-in/2-vuon-cot-kinh.jpg"
+            data-lightbox-title="2. VƯỜN CỘT KINH"
+            data-lightbox-desc="Hai hàng cột đá tạo nên phối cảnh đẹp và chiều sâu cho bức ảnh. Gợi ý: Đứng ở trung tâm lối đi, sử dụng góc rộng để tạo bố cục cân đối."
+          >
+            <div class="checkin-card__bg media-fallback-host">
+              <img src="../assets/images/check-in/2-vuon-cot-kinh.jpg" alt="2. Vườn Cột Kinh" loading="lazy" decoding="async" data-fallback-label="2-vuon-cot-kinh.jpg" />
+            </div>
+            <h3 class="checkin-card__title">2. VƯỜN CỘT KINH</h3>
+            <p>Hai hàng cột đá tạo nên phối cảnh đẹp và chiều sâu cho bức ảnh.</p>
+            <p class="checkin-card__tip"><strong>Gợi ý:</strong> Đứng ở trung tâm lối đi, sử dụng góc rộng để tạo bố cục cân đối.</p>
+          </article>
+
+          <!-- 3. Chùa Ngọc -->
+          <article
+            class="checkin-card checkin-item--3 reveal-item"
+            tabindex="0"
+            role="button"
+            data-category="architecture landscape"
+            data-lightbox-index="2"
+            data-lightbox-src="../assets/images/check-in/3-chua-ngoc.jpg"
+            data-lightbox-title="3. CHÙA NGỌC"
+            data-lightbox-desc="Công trình bằng đá trên đỉnh núi tạo nên khung hình hùng vĩ. Gợi ý: Chụp từ góc rộng, kết hợp kiến trúc chùa và nền núi rừng."
+          >
+            <div class="checkin-card__bg media-fallback-host">
+              <img src="../assets/images/check-in/3-chua-ngoc.jpg" alt="3. Chùa Ngọc" loading="lazy" decoding="async" data-fallback-label="3-chua-ngoc.jpg" />
+            </div>
+            <h3 class="checkin-card__title">3. CHÙA NGỌC</h3>
+            <p>Công trình bằng đá trên đỉnh núi tạo nên khung hình hùng vĩ.</p>
+            <p class="checkin-card__tip"><strong>Gợi ý:</strong> Chụp từ góc rộng, kết hợp kiến trúc chùa và nền núi rừng.</p>
+          </article>
+
+          <!-- 4. Hồ Lục Nhạc -->
+          <article
+            class="checkin-card checkin-item--4 reveal-item"
+            tabindex="0"
+            role="button"
+            data-category="landscape"
+            data-lightbox-index="3"
+            data-lightbox-src="../assets/images/check-in/4-ho-luc-nhac.jpg"
+            data-lightbox-title="4. HỒ LỤC NHẠC"
+            data-lightbox-desc="Mặt hồ và những ngọn núi đá tạo nên cảnh quan đặc trưng của Tam Chúc. Gợi ý: Chụp từ thuyền hoặc bờ hồ vào buổi sáng, lấy núi đá làm hậu cảnh."
+          >
+            <div class="checkin-card__bg media-fallback-host">
+              <img src="../assets/images/check-in/4-ho-luc-nhac.jpg" alt="4. Hồ Lục Nhạc" loading="lazy" decoding="async" data-fallback-label="4-ho-luc-nhac.jpg" />
+            </div>
+            <h3 class="checkin-card__title">4. HỒ LỤC NHẠC</h3>
+            <p>Mặt hồ và những ngọn núi đá tạo nên cảnh quan đặc trưng của Tam Chúc.</p>
+            <p class="checkin-card__tip"><strong>Gợi ý:</strong> Chụp từ thuyền hoặc bờ hồ vào buổi sáng, lấy núi đá làm hậu cảnh.</p>
+          </article>
+
+          <!-- 5. Đình Tam Chúc -->
+          <article
+            class="checkin-card checkin-item--5 reveal-item"
+            tabindex="0"
+            role="button"
+            data-category="architecture landscape"
+            data-lightbox-index="4"
+            data-lightbox-src="../assets/images/check-in/5-dinh-tam-chuc.jpg"
+            data-lightbox-title="5. ĐÌNH TAM CHÚC"
+            data-lightbox-desc="Công trình mang kiến trúc đình làng truyền thống giữa không gian hồ và núi. Gợi ý: Chụp từ vị trí có thể quan sát toàn bộ công trình và cảnh quan xung quanh."
+          >
+            <div class="checkin-card__bg media-fallback-host">
+              <img src="../assets/images/check-in/5-dinh-tam-chuc.jpg" alt="5. Đình Tam Chúc" loading="lazy" decoding="async" data-fallback-label="5-dinh-tam-chuc.jpg" />
+            </div>
+            <h3 class="checkin-card__title">5. ĐÌNH TAM CHÚC</h3>
+            <p>Công trình mang kiến trúc đình làng truyền thống giữa không gian hồ và núi.</p>
+            <p class="checkin-card__tip"><strong>Gợi ý:</strong> Chụp từ vị trí có thể quan sát toàn bộ công trình và cảnh quan xung quanh.</p>
+          </article>
+
+          <!-- 6. Toàn cảnh Tam Chúc -->
+          <article
+            class="checkin-card checkin-item--6 reveal-item"
+            tabindex="0"
+            role="button"
+            data-category="landscape"
+            data-lightbox-index="5"
+            data-lightbox-src="../assets/images/check-in/6-toan-canh-tam-chuc.jpg"
+            data-lightbox-title="6. TOÀN CẢNH TAM CHÚC"
+            data-lightbox-desc="Sự kết hợp giữa hồ nước, núi đá và các công trình tạo nên bức tranh thiên nhiên đặc sắc. Gợi ý: Chọn điểm quan sát trên cao hoặc góc nhìn toàn cảnh để ghi lại vẻ đẹp của quần thể."
+          >
+            <div class="checkin-card__bg media-fallback-host">
+              <img src="../assets/images/check-in/6-toan-canh-tam-chuc.jpg" alt="6. Toàn cảnh Tam Chúc" loading="lazy" decoding="async" data-fallback-label="6-toan-canh-tam-chuc.jpg" />
+            </div>
+            <h3 class="checkin-card__title">6. TOÀN CẢNH TAM CHÚC</h3>
+            <p>Sự kết hợp giữa hồ nước, núi đá và các công trình tạo nên bức tranh thiên nhiên đặc sắc.</p>
+            <p class="checkin-card__tip"><strong>Gợi ý:</strong> Chọn điểm quan sát trên cao hoặc góc nhìn toàn cảnh để ghi lại vẻ đẹp của quần thể.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mẹo chụp ảnh đẹp -->
+    <section class="content-section content-section--light">
+      <div class="container">
+        <div class="section-heading-block reveal-item">
+          <span class="eyebrow">Cẩm nang nhiếp ảnh</span>
+          <h2 class="section-heading-block__title">Mẹo chụp ảnh đẹp</h2>
+        </div>
+
+        <div class="tips-grid reveal-item">
+          <article class="tip-card">
+            <div class="tip-card__num">Chọn góc chụp</div>
+            <p style="font-size:var(--text-sm);">Ưu tiên góc rộng để ghi lại kiến trúc và cảnh quan.</p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-card__num">Trang phục</div>
+            <p style="font-size:var(--text-sm);">Áo dài, trang phục truyền thống hoặc quần áo có màu sắc hài hòa với thiên nhiên.</p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-card__num">Thời điểm</div>
+            <p style="font-size:var(--text-sm);">Sáng sớm và chiều muộn thường có ánh sáng đẹp.</p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-card__num">Thiết bị</div>
+            <p style="font-size:var(--text-sm);">Điện thoại có camera góc rộng hoặc máy ảnh đều phù hợp.</p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-card__num">Bố cục</div>
+            <p style="font-size:var(--text-sm);">Kết hợp núi, hồ và công trình kiến trúc để tạo chiều sâu.</p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-card__num">Ứng xử</div>
+            <p style="font-size:var(--text-sm);">Không trèo lên công trình, không xâm phạm khu vực thờ tự và tuân thủ quy định chụp ảnh.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox toàn màn hình -->
+  <div class="lightbox" id="heritageLightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox__top">
+      <span class="lightbox__counter" id="lightboxCounter">01 / 06</span>
+      <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Đóng">✕</button>
+    </div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+      <img src="" alt="" class="lightbox__img" id="lightboxImg" />
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Ảnh sau">›</button>
+    </div>
+    <div class="lightbox__caption">
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxDesc"></p>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="../js/data/content-vi.js" defer></script>
+  <script src="../js/data/content-en.js" defer></script>
+  <script src="../js/core/i18n.js" defer></script>
+  <script src="../js/core/layout.js" defer></script>
+  <script src="../js/core/navigation.js" defer></script>
+  <script src="../js/features/gallery.js" defer></script>
+  <script src="../js/features/interactions.js" defer></script>
+  <script src="../js/features/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

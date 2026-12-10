@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04. Ẩm thực – TALETRIP Chùa Tam Chúc</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="am-thuc" data-root="../">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Hero thống nhất từ ảnh đại diện Trang chủ -->
+    <section class="page-hero page-hero--am-thuc">
+      <div class="page-hero__media media-fallback-host">
+        <img src="../assets/images/index/trang-chu-tam-chuc.jpg" alt="Toàn cảnh quần thể Chùa Tam Chúc – Hành trình ẩm thực Ninh Bình" class="page-hero__img" decoding="async" data-fallback-label="index/trang-chu-tam-chuc.jpg" />
+      </div>
+      <div class="page-hero__scrim"></div>
+      <div class="container">
+        <span class="page-hero__breadcrumb"><a href="../index.html" data-nav-link data-i18n="nav.home">Trang chủ</a> / 04 · Ẩm thực</span>
+        <h1 class="page-hero__title">HƯƠNG VỊ NINH BÌNH – DẤU ẤN TRONG HÀNH TRÌNH KHÁM PHÁ TAM CHÚC</h1>
+        <p class="page-hero__lead">
+          Ẩm thực là một phần không thể thiếu trong hành trình khám phá Tam Chúc. Từ những món đặc sản nổi tiếng của Ninh Bình đến các món ăn dân dã tại địa phương, mỗi hương vị đều mang đến một trải nghiệm gần gũi về đời sống và văn hóa vùng đất.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4.1 Giới thiệu ẩm thực địa phương -->
+    <section class="content-section content-section--cream">
+      <div class="container">
+        <div class="food-intro-grid reveal-item">
+          <div>
+            <span class="eyebrow">4.1 · Khám phá ẩm thực</span>
+            <h2 class="section-heading-block__title">Nét ẩm thực bản địa trên cung đường Tam Chúc</h2>
+            <p class="food-intro__lead">
+              Từ những món ăn sáng dân dã tại trung tâm Phủ Lý đến các nhà hàng phục vụ đặc sản dê và món đồng quê gần khu du lịch Tam Chúc, hành trình ẩm thực giúp du khách cảm nhận trọn vẹn đời sống văn hóa vùng đất.
+            </p>
+            <div class="food-highlights">
+              <div class="food-highlight-pill">
+                <span class="food-highlight-pill__num">01</span>
+                <span>Bánh cuốn chả nướng &amp; canh bánh đa cá rô tại trung tâm Phủ Lý</span>
+              </div>
+              <div class="food-highlight-pill">
+                <span class="food-highlight-pill__num">02</span>
+                <span>Món ăn gia đình, đồng quê thuận tiện dừng chân gần Tam Chúc</span>
+              </div>
+              <div class="food-highlight-pill">
+                <span class="food-highlight-pill__num">03</span>
+                <span>Các món chế biến từ thịt dê đặc trưng khu vực Kim Bảng</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="food-intro__media media-fallback-host">
+            <img src="../assets/images/index/am-thuc.jpg" alt="Không gian thưởng thức ẩm thực trong hành trình du lịch Tam Chúc" loading="lazy" decoding="async" data-fallback-label="index/am-thuc.jpg" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.2 Bộ sưu tập món ăn & Địa điểm thưởng thức -->
+    <section class="content-section content-section--light">
+      <div class="container">
+        <div class="section-heading-row reveal-item">
+          <div class="section-heading-block" style="margin-bottom:0;">
+            <span class="eyebrow">4.2 · Món ăn &amp; Địa điểm thưởng thức</span>
+            <h2 class="section-heading-block__title">Bốn điểm dừng ẩm thực tiêu biểu</h2>
+            <p class="section-heading-block__desc">
+              Chọn nhóm món ăn hoặc nhấn vào ảnh để phóng to, nhấn “Xem trên bản đồ” để định vị nhanh trên bản đồ tương tác bên dưới.
+            </p>
+          </div>
+
+          <div class="filter-bar filter-bar--light" role="group" aria-label="Lọc nhóm địa điểm ẩm thực" data-filter-group="foodCardsGrid">
+            <button type="button" class="filter-pill is-active" data-filter-value="all" aria-pressed="true" data-i18n="food.filterAll">Tất cả (4)</button>
+            <button type="button" class="filter-pill" data-filter-value="phuly" aria-pressed="false" data-i18n="food.filterPhuLy">Đặc sản Phủ Lý</button>
+            <button type="button" class="filter-pill" data-filter-value="local" aria-pressed="false" data-i18n="food.filterLocal">Nhà hàng &amp; Ẩm thực địa phương</button>
+          </div>
+        </div>
+
+        <div class="food-grid reveal-item" id="foodCardsGrid">
+          <!-- 1. Bánh Cuốn Phủ Lý Leo Quán -->
+          <article class="food-card" data-category="phuly">
+            <div class="food-card__media media-fallback-host">
+              <img src="../assets/images/am-thuc/01-banh-cuon-phu-ly.jpg" alt="Bánh Cuốn Phủ Lý Leo Quán" loading="lazy" decoding="async" data-fallback-label="01-banh-cuon-phu-ly.jpg" />
+              <span class="food-card__cat">Đặc sản Phủ Lý</span>
+              <span class="food-card__price">Khoảng 25.000–55.000đ/suất</span>
+              <button
+                type="button"
+                class="landmark-zoom-btn"
+                data-lightbox-index="0"
+                data-lightbox-src="../assets/images/am-thuc/01-banh-cuon-phu-ly.jpg"
+                data-lightbox-title="Bánh Cuốn Phủ Lý Leo Quán"
+                data-lightbox-desc="Bánh cuốn tráng mỏng ăn cùng chả nướng và nước chấm đậm vị tại 160 đường Trường Chinh, Phủ Lý."
+              >Phóng to</button>
+            </div>
+            <div class="food-card__body">
+              <h3 class="food-card__title">Bánh Cuốn Phủ Lý Leo Quán</h3>
+              <p class="food-card__row"><strong>Địa chỉ:</strong> 160 đường Trường Chinh, phường Phủ Lý, tỉnh Ninh Bình.</p>
+              <p class="food-card__row"><strong>Món nổi bật:</strong> Bánh cuốn chả nướng Phủ Lý, bánh cuốn truyền thống, chả nướng.</p>
+              <p class="food-card__row"><strong>Giá tham khảo:</strong> Khoảng 25.000–55.000đ/suất.</p>
+              <p class="food-card__row"><strong>Vị trí:</strong> Khu vực trung tâm Phủ Lý, phù hợp kết hợp khi di chuyển từ Tam Chúc về trung tâm.</p>
+              <p class="food-card__row"><strong>Điểm đặc biệt:</strong> Bánh cuốn được tráng mỏng, ăn cùng chả nướng và nước chấm đậm vị, là trải nghiệm ẩm thực sáng đặc trưng của địa phương.</p>
+              <div class="food-card__actions">
+                <button type="button" class="btn btn--gold" data-focus-pin="leo-quan">Xem trên bản đồ</button>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Cu%E1%BB%91n+Ph%E1%BB%A7+L%C3%BD+Leo+Qu%C3%A1n+160+Tr%C6%B0%E1%BB%9Dng+Chinh+Ph%E1%BB%A7+L%C3%BD"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline-dark"
+                >Chỉ đường Google Maps</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Canh bánh đa cá rô Quý Duyên -->
+          <article class="food-card" data-category="phuly">
+            <div class="food-card__media media-fallback-host">
+              <img src="../assets/images/am-thuc/02-banh-da-ca-ro.jpg" alt="Canh bánh đa cá rô Quý Duyên" class="img-focus-bowl" loading="lazy" decoding="async" data-fallback-label="02-banh-da-ca-ro.jpg" />
+              <span class="food-card__cat">Đặc sản Phủ Lý</span>
+              <span class="food-card__price">Khoảng 40.000–70.000đ/bát</span>
+              <button
+                type="button"
+                class="landmark-zoom-btn"
+                data-lightbox-index="1"
+                data-lightbox-src="../assets/images/am-thuc/02-banh-da-ca-ro.jpg"
+                data-lightbox-title="Canh bánh đa cá rô Quý Duyên"
+                data-lightbox-desc="Canh bánh đa cá rô đồng ăn kèm rau cải, hương vị thanh ngọt tại 68 đường Lương Văn Đài, Phủ Lý."
+              >Phóng to</button>
+            </div>
+            <div class="food-card__body">
+              <h3 class="food-card__title">Canh bánh đa cá rô Quý Duyên</h3>
+              <p class="food-card__row"><strong>Địa chỉ:</strong> 68 đường Lương Văn Đài, phường Phủ Lý, tỉnh Ninh Bình.</p>
+              <p class="food-card__row"><strong>Món nổi bật:</strong> Canh bánh đa cá rô đồng, bánh đa cá rô ăn kèm rau cải.</p>
+              <p class="food-card__row"><strong>Giá tham khảo:</strong> Khoảng 40.000–70.000đ/bát; cần xác nhận với quán.</p>
+              <p class="food-card__row"><strong>Vị trí:</strong> Khu vực trung tâm Phủ Lý, thuận tiện cho du khách muốn thưởng thức món ăn địa phương trong ngày.</p>
+              <p class="food-card__row"><strong>Điểm đặc biệt:</strong> Cá rô đồng được chế biến kết hợp với nước dùng thanh ngọt và bánh đa, tạo nên hương vị dân dã đặc trưng của vùng đồng bằng Bắc Bộ.</p>
+              <div class="food-card__actions">
+                <button type="button" class="btn btn--gold" data-focus-pin="quy-duyen">Xem trên bản đồ</button>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Canh+b%C3%A1nh+%C4%91a+c%C3%A1+r%C3%B4+Qu%C3%BD+Duy%C3%AAn+68+L%C6%B0%C6%A1ng+V%C4%83n+%C4%90%C3%A0i+Ph%E1%BB%A7+L%C3%BD"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline-dark"
+                >Chỉ đường Google Maps</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Nhà hàng Trung Kiên -->
+          <article class="food-card" data-category="local">
+            <div class="food-card__media media-fallback-host">
+              <img src="../assets/images/am-thuc/03-nha-hang-trung-kien.jpg" alt="Nhà hàng Trung Kiên" loading="lazy" decoding="async" data-fallback-label="03-nha-hang-trung-kien.jpg" />
+              <span class="food-card__cat">Nhà hàng gần Tam Chúc</span>
+              <span class="food-card__price">Giá liên hệ trực tiếp</span>
+              <button
+                type="button"
+                class="landmark-zoom-btn"
+                data-lightbox-index="2"
+                data-lightbox-src="../assets/images/am-thuc/03-nha-hang-trung-kien.jpg"
+                data-lightbox-title="Nhà hàng Trung Kiên"
+                data-lightbox-desc="Phục vụ gà nướng mật ong, các món dê, cá và món ăn đồng quê tại Khu Cốc Trại, phường Tam Chúc."
+              >Phóng to</button>
+            </div>
+            <div class="food-card__body">
+              <h3 class="food-card__title">Nhà hàng Trung Kiên</h3>
+              <p class="food-card__row"><strong>Địa chỉ:</strong> Khu Cốc Trại, phường Tam Chúc, tỉnh Ninh Bình.</p>
+              <p class="food-card__row"><strong>Món nổi bật:</strong> Gà nướng mật ong, các món dê, cá và món ăn đồng quê.</p>
+              <p class="food-card__row"><strong>Giá tham khảo:</strong> Chưa có bảng giá công khai được xác minh.</p>
+              <p class="food-card__row"><strong>Vị trí:</strong> Khu vực gần khu du lịch Tam Chúc, thuận tiện dừng chân sau khi tham quan.</p>
+              <p class="food-card__row"><strong>Điểm đặc biệt:</strong> Có các món ăn gia đình và thực đơn phù hợp nhóm khách du lịch.</p>
+              <div class="food-card__actions">
+                <button type="button" class="btn btn--gold" data-focus-pin="trung-kien">Xem trên bản đồ</button>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0+h%C3%A0ng+Trung+Ki%C3%AAn+C%E1%BB%91c+Tr%E1%BA%A1i+Tam+Ch%C3%BAc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline-dark"
+                >Chỉ đường Google Maps</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Nhà hàng Thịt Dê Lâm Thụ -->
+          <article class="food-card" data-category="local">
+            <div class="food-card__media media-fallback-host">
+              <img src="../assets/images/am-thuc/04-thit-de-lam-thu.jpg" alt="Nhà hàng Thịt Dê Lâm Thụ" loading="lazy" decoding="async" data-fallback-label="04-thit-de-lam-thu.jpg" />
+              <span class="food-card__cat">Đặc sản thịt dê</span>
+              <span class="food-card__price">Hỏi giá theo đĩa &amp; trọng lượng</span>
+              <button
+                type="button"
+                class="landmark-zoom-btn"
+                data-lightbox-index="3"
+                data-lightbox-src="../assets/images/am-thuc/04-thit-de-lam-thu.jpg"
+                data-lightbox-title="Nhà hàng Thịt Dê Lâm Thụ"
+                data-lightbox-desc="Đặc sản dê tái chanh, dê hấp, dê nướng, dê xào lăn tại 55 Nguyễn Khuyến, khu vực Kim Bảng."
+              >Phóng to</button>
+            </div>
+            <div class="food-card__body">
+              <h3 class="food-card__title">Nhà hàng Thịt Dê Lâm Thụ</h3>
+              <p class="food-card__row"><strong>Địa chỉ:</strong> 55 Nguyễn Khuyến, khu vực Kim Bảng, tỉnh Ninh Bình.</p>
+              <p class="food-card__row"><strong>Món nổi bật:</strong> Dê tái chanh, dê hấp, dê nướng, dê xào lăn và các món chế biến từ dê.</p>
+              <p class="food-card__row"><strong>Giá tham khảo:</strong> Chưa xác minh được bảng giá hiện hành; hỏi giá theo đĩa và trọng lượng.</p>
+              <p class="food-card__row"><strong>Vị trí:</strong> Khu vực trung tâm Kim Bảng, phù hợp kết hợp tham quan các điểm du lịch lân cận.</p>
+              <div class="food-card__actions">
+                <button type="button" class="btn btn--gold" data-focus-pin="lam-thu">Xem trên bản đồ</button>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0+h%C3%A0ng+Th%E1%BB%8Bt+D%C3%AA+L%C3%A2m+Th%E1%BB%A5+55+Nguy%E1%BB%85n+Khuy%E1%BA%BFn+Kim+B%E1%BA%A3ng"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline-dark"
+                >Chỉ đường Google Maps</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4.3 Bản đồ đánh dấu 4 địa điểm ăn uống -->
+        <div class="food-map-section" id="ban-do-am-thuc">
+          <div class="section-heading-block reveal-item">
+            <span class="eyebrow">4.3 · Bản đồ ẩm thực</span>
+            <h2 class="section-heading-block__title">Định vị các địa điểm thưởng thức quanh Tam Chúc</h2>
+            <p class="section-heading-block__desc">
+              Chọn từng địa điểm ở danh sách bên trái để bản đồ tự động phóng tới vị trí, xem món nổi bật và mở chỉ đường Google Maps.
+            </p>
+          </div>
+
+          <div class="map-wrapper">
+            <div class="map-sidebar" id="foodMapSidebar">
+              <h3 class="map-sidebar__title">Danh sách địa điểm</h3>
+            </div>
+            <div id="foodMap" class="leaflet-canvas" aria-label="Bản đồ các địa điểm ẩm thực quanh Tam Chúc"></div>
+          </div>
+
+          <p class="map-caption-note">
+            Lưu ý bản đồ: Vị trí các quán ăn sử dụng tọa độ tham khảo theo tuyến đường/khu vực; vui lòng nhấn “Mở trên Google Maps” để nhận chỉ đường chi tiết từng số nhà.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox xem ảnh món ăn -->
+  <div class="lightbox" id="heritageLightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox__top">
+      <span class="lightbox__counter" id="lightboxCounter">01 / 04</span>
+      <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Đóng">✕</button>
+    </div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+      <img src="" alt="" class="lightbox__img" id="lightboxImg" />
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Ảnh sau">›</button>
+    </div>
+    <div class="lightbox__caption">
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxDesc"></p>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="../js/data/content-vi.js" defer></script>
+  <script src="../js/data/content-en.js" defer></script>
+  <script src="../js/core/i18n.js" defer></script>
+  <script src="../js/core/layout.js" defer></script>
+  <script src="../js/core/navigation.js" defer></script>
+  <script src="../js/features/gallery.js" defer></script>
+  <script src="../js/features/interactions.js" defer></script>
+  <script src="../js/features/maps.js" defer></script>
+  <script src="../js/features/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

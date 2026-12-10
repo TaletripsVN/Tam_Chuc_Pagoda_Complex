@@ -1,0 +1,70 @@
+/* ==========================================================================
+   TALETRIP – CHÙA TAM CHÚC | DESIGN TOKENS (VARIABLES)
+   Bảng màu lấy cảm hứng từ cảnh quan: Xanh ngọc, Xanh rêu, Trắng đá, Vàng đồng, Nâu gỗ
+   ========================================================================== */
+
+:root {
+  /* Màu sắc cốt lõi */
+  --color-moss-deep: #0f1f1a;        /* Nền tối điện ảnh (Hero, Footer, Drawer) */
+  --color-moss-dark: #162c25;        /* Bề mặt tối phụ (Card tối, Overlay) */
+  --color-moss-mid: #224036;         /* Viền / trạng thái hover nền tối */
+
+  --color-jade: #1e6b63;             /* Xanh ngọc mặt hồ Lục Nhạc */
+  --color-jade-light: #2d8f85;       /* Xanh ngọc sáng (hover, điểm nhấn) */
+  --color-jade-soft: rgba(30, 107, 99, 0.12);
+
+  --color-stone-white: #f5f2eb;      /* Trắng đá ấm - nền đọc nội dung dài */
+  --color-stone-cream: #faf8f4;      /* Trắng sáng hơn cho thẻ nổi */
+  --color-stone-border: #e3ddd1;     /* Đường kẻ mảnh trên nền sáng */
+
+  --color-gold: #c69c53;             /* Vàng đồng di sản */
+  --color-gold-light: #dfc084;       /* Vàng sáng trên nền tối */
+  --color-gold-subtle: rgba(198, 156, 83, 0.18);
+
+  --color-wood: #5c3d2e;             /* Nâu gỗ kiến trúc truyền thống */
+  --color-wood-dark: #2a201b;        /* Chữ chính trên nền sáng */
+  --color-text-muted: #5a544c;       /* Chữ phụ trên nền sáng */
+  --color-text-light: #f2efe9;       /* Chữ chính trên nền tối */
+  --color-text-light-muted: rgba(242, 239, 233, 0.76);
+
+  /* Typography (Hỗ trợ đầy đủ dấu tiếng Việt) */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.85rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.2vw, 0.95rem);
+  --text-base: clamp(0.975rem, 0.94rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.35rem);
+  --text-xl: clamp(1.45rem, 1.25rem + 0.9vw, 2rem);
+  --text-2xl: clamp(2rem, 1.55rem + 1.8vw, 3.1rem);
+  --text-hero: clamp(2.25rem, 1.45rem + 3.4vw, 4.75rem);
+
+  /* Layout & Spacing */
+  --container-max: 1380px;
+  --container-narrow: 920px;
+  --gutter: clamp(1.15rem, 3vw, 3rem);
+  --section-space: clamp(4rem, 8vw, 7.5rem);
+  --header-height: 76px;
+
+  /* Bo góc & Đổ bóng tinh tế */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --shadow-soft: 0 12px 32px rgba(15, 31, 26, 0.08);
+  --shadow-elevated: 0 24px 54px rgba(15, 31, 26, 0.22);
+
+  /* Chuyển động */
+  --ease-heritage: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 240ms;
+  --duration-base: 480ms;
+  --duration-slow: 850ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-header: 900;
+  --z-drawer-backdrop: 950;
+  --z-drawer: 1000;
+  --z-modal: 1100;
+  --z-transition: 1200;
+}

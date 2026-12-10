@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TALETRIP – Khám phá di sản Chùa Tam Chúc: Chạm vào miền di sản – Khám phá câu chuyện nghìn năm giữa non nước." />
+  <title>TALETRIP – Khám Phá Di Sản Chùa Tam Chúc</title>
+
+  <!-- Google Fonts hỗ trợ đầy đủ tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Hệ thống CSS tách lớp -->
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body data-page="home" data-root="./">
+  <!-- Header, Drawer 7 mục & Page Transition tự động nạp từ layout.js -->
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- ================================================================
+         HERO SECTION (Toàn cảnh di sản Chùa Tam Chúc + Chuyển động CSS nhẹ)
+         ================================================================ -->
+    <section class="hero" id="heroSection" aria-label="Giới thiệu Chùa Tam Chúc">
+      <div class="hero__media media-fallback-host">
+        <img
+          src="./assets/images/index/trang-chu-tam-chuc.jpg"
+          alt="Toàn cảnh hồ Tam Chúc, núi đá vôi và quần thể kiến trúc Chùa Tam Chúc"
+          class="hero__bg-img"
+          decoding="async"
+          data-fallback-label="index/trang-chu-tam-chuc.jpg"
+        />
+      </div>
+
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__content">
+          <p class="hero__slogan hero-reveal" data-i18n="hero.slogan">
+            Chạm vào miền di sản – Khám phá câu chuyện nghìn năm giữa non nước.
+          </p>
+
+          <h1 class="hero__title hero-reveal hero-reveal--delay-1" data-i18n="hero.title">
+            TAM CHÚC – MIỀN ĐẤT PHẬT GIỮA NON NƯỚC
+          </h1>
+
+          <p class="hero__subtitle hero-reveal hero-reveal--delay-2" data-i18n="hero.subtitle">
+            “Một vùng đất – Nhiều lớp ký ức – Hành trình khám phá di sản.”
+          </p>
+
+          <div class="hero__actions hero-reveal hero-reveal--delay-3">
+            <a href="#kham-pha" class="btn btn--gold">
+              <span data-i18n="hero.cta">BẮT ĐẦU KHÁM PHÁ</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#loi-chao" class="btn btn--outline-light" data-i18n="hero.ctaSecondary">
+              Đọc lời chào mở đầu
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         LỜI CHÀO MỞ ĐẦU (Nguyên văn từ tài liệu chính thức)
+         ================================================================ -->
+    <section class="welcome-section" id="loi-chao">
+      <div class="container">
+        <div class="welcome-grid">
+          <div class="welcome-aside reveal-item">
+            <span class="eyebrow" data-i18n="welcome.eyebrow">Lời chào mở đầu</span>
+            <h2 class="welcome-aside__heading" data-i18n="welcome.heading">
+              Hành trình chạm vào miền di sản
+            </h2>
+            <blockquote class="welcome-aside__quote" data-i18n="hero.slogan">
+              Chạm vào miền di sản – Khám phá câu chuyện nghìn năm giữa non nước.
+            </blockquote>
+            <figure class="welcome-aside__figure media-fallback-host">
+              <img
+                src="./assets/images/cau-chuyen-lich-su/non-nuoc-tam-chuc.jpg"
+                alt="Bình minh trên vùng núi đá vôi và mặt hồ Tam Chúc"
+                loading="lazy"
+                decoding="async"
+                data-fallback-label="non-nuoc-tam-chuc.jpg"
+              />
+            </figure>
+          </div>
+
+          <div class="welcome-prose reveal-item">
+            <p class="welcome-prose__lead" data-i18n="welcome.p1">
+              Chào mừng bạn đến với Chùa Tam Chúc – miền đất Phật giữa non nước hữu tình.
+            </p>
+            <p data-i18n="welcome.p2">
+              Giữa vùng núi đá vôi trùng điệp và mặt hồ mênh mang, Tam Chúc hiện lên như một bức tranh giao hòa giữa thiên nhiên, kiến trúc và đời sống tâm linh. Nơi đây không chỉ gây ấn tượng bởi những công trình Phật giáo đồ sộ mà còn lưu giữ những dấu tích khảo cổ, câu chuyện dân gian và nét văn hóa tín ngưỡng được gìn giữ qua nhiều thế hệ.
+            </p>
+            <p data-i18n="welcome.p3">
+              Từ dấu tích của ngôi chùa cổ, câu chuyện Tiền Lục Nhạc – Hậu Thất Tinh đến sự hình thành của quần thể kiến trúc Tam Chúc ngày nay, mỗi góc cảnh nơi đây đều mở ra một lát cắt về lịch sử và văn hóa vùng đất.
+            </p>
+            <p class="welcome-prose__closing" data-i18n="welcome.p4">
+              Hãy cùng TALETRIP bước vào hành trình khám phá Tam Chúc – nơi quá khứ, hiện tại và những giá trị tinh thần gặp gỡ giữa miền non nước Ninh Bình.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         7 THẺ KHÁM PHÁ CHÍNH (Bố cục lưới bất đối xứng + Tùy chọn Carousel)
+         ================================================================ -->
+    <section class="explore-section" id="kham-pha" aria-labelledby="exploreHeading">
+      <div class="container">
+        <div class="explore-header reveal-item">
+          <div>
+            <span class="eyebrow" data-i18n="explore.eyebrow">7 chặng hành trình di sản</span>
+            <h2 class="explore-header__title" id="exploreHeading" data-i18n="explore.title">
+              Khám phá Tam Chúc cùng TALETRIP
+            </h2>
+          </div>
+
+          <div class="view-switcher" role="group" aria-label="Chế độ hiển thị danh mục">
+            <button type="button" class="view-switcher__btn is-active" data-view-mode="grid" aria-pressed="true" data-i18n="explore.viewGrid">
+              Lưới di sản
+            </button>
+            <button type="button" class="view-switcher__btn" data-view-mode="carousel" aria-pressed="false" data-i18n="explore.viewCarousel">
+              Băng chuyền
+            </button>
+          </div>
+        </div>
+
+        <div class="explore-grid" id="exploreGrid">
+          <!-- Thẻ 01 -->
+          <a href="./pages/lich-su.html" class="explore-card explore-card--1 reveal-item" data-nav-link>
+            <div class="explore-card__media media-fallback-host">
+              <img src="./assets/images/index/lich-su-tam-chuc.jpg" alt="Câu chuyện lịch sử Tam Chúc" class="explore-card__img" loading="lazy" decoding="async" data-fallback-label="index/lich-su-tam-chuc.jpg" />
+            </div>
+            <div class="explore-card__overlay" aria-hidden="true"></div>
+            <span class="explore-card__num">01</span>
+            <h3 class="explore-card__title" data-i18n="card.1.title">Câu chuyện lịch sử</h3>
+            <p class="explore-card__desc" data-i18n="card.1.desc">
+              Từ dấu tích cư trú tiền sử tại Hang Đội 4, ngôi chùa cổ thời Đinh đến huyền tích Tiền Lục Nhạc – Hậu Thất Tinh và dấu mốc 11/9/2025.
+            </p>
+            <span class="explore-card__cta">
+              <span data-i18n="explore.cta">Khám phá</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <!-- Thẻ 02 -->
+          <a href="./pages/dia-danh.html" class="explore-card explore-card--2 reveal-item" data-nav-link>
+            <div class="explore-card__media media-fallback-host">
+              <img src="./assets/images/index/dia-danh.jpg" alt="Khám phá 7 địa danh Tam Chúc" class="explore-card__img" loading="lazy" decoding="async" data-fallback-label="index/dia-danh.jpg" />
+            </div>
+            <div class="explore-card__overlay" aria-hidden="true"></div>
+            <span class="explore-card__num">02</span>
+            <h3 class="explore-card__title" data-i18n="card.2.title">Khám phá địa danh</h3>
+            <p class="explore-card__desc" data-i18n="card.2.desc">
+              Bước qua 7 biểu tượng kiến trúc và cảnh quan: Điện Tam Thế, Điện Pháp Chủ, Điện Quan Âm, Chùa Ngọc, Vườn Cột Kinh, Đình Tam Chúc và Hồ Lục Nhạc.
+            </p>
+            <span class="explore-card__cta">
+              <span data-i18n="explore.cta">Khám phá</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <!-- Thẻ 03 -->
+          <a href="./pages/van-hoa.html" class="explore-card explore-card--3 reveal-item" data-nav-link>
+            <div class="explore-card__media media-fallback-host">
+              <img src="./assets/images/index/van-hoa.jpg" alt="Văn hóa và tín ngưỡng Tam Chúc" class="explore-card__img" loading="lazy" decoding="async" data-fallback-label="index/van-hoa.jpg" />
+            </div>
+            <div class="explore-card__overlay" aria-hidden="true"></div>
+            <span class="explore-card__num">03</span>
+            <h3 class="explore-card__title" data-i18n="card.3.title">Văn hóa</h3>
+            <p class="explore-card__desc" data-i18n="card.3.desc">
+              Không gian hội tụ Phật giáo, tín ngưỡng thờ Mẫu, lễ hội Xuân Chùa Tam Chúc, lễ hội làng Tam Chúc, dấu ấn Vesak 2019 và văn hóa cộng đồng.
+            </p>
+            <span class="explore-card__cta">
+              <span data-i18n="explore.cta">Khám phá</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <!-- Thẻ 04 -->
+          <a href="./pages/am-thuc.html" class="explore-card explore-card--4 reveal-item" data-nav-link>
+            <div class="explore-card__media media-fallback-host">
+              <img src="./assets/images/index/am-thuc.jpg" alt="Ẩm thực Ninh Bình quanh Tam Chúc" class="explore-card__img" loading="lazy" decoding="async" data-fallback-label="index/am-thuc.jpg" />
+            </div>
+            <div class="explore-card__overlay" aria-hidden="true"></div>
+            <span class="explore-card__num">04</span>
+            <h3 class="explore-card__title" data-i18n="card.4.title">Ẩm thực</h3>
+            <p class="explore-card__desc" data-i18n="card.4.desc">
+              Hương vị Ninh Bình trong hành trình khám phá Tam Chúc với bánh cuốn chả nướng Phủ Lý, canh bánh đa cá rô và các món đặc sản địa phương.
+            </p>
+            <span class="explore-card__cta">
+              <span data-i18n="explore.cta">Khám phá</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <!-- Thẻ 05 -->
+          <a href="./pages/duong-di.html" class="explore-card explore-card--5 reveal-item" data-nav-link>
+            <div class="explore-card__media media-fallback-host">
+              <img src="./assets/images/index/duong-di.jpg" alt="Đường đi và bản đồ Tam Chúc" class="explore-card__img" loading="lazy" decoding="async" data-fallback-label="index/duong-di.jpg" />
+            </div>
+            <div class="explore-card__overlay" aria-hidden="true"></div>
+            <span class="explore-card__num">05</span>
+            <h3 class="explore-card__title" data-i18n="card.5.title">Đường đi</h3>
+            <p class="explore-card__desc" data-i18n="card.5.desc">
+              Vị trí Khu du lịch quốc gia Tam Chúc, bản đồ chỉ đường tương tác, lộ trình 6 bước tham quan và những lưu ý di chuyển thiết thực.
+            </p>
+            <span class="explore-card__cta">
+              <span data-i18n="explore.cta">Khám phá</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <!-- Thẻ 06 -->
+          <a href="./pages/cam-nang.html" class="explore-card explore-card--6 reveal-item" data-nav-link>
+            <div class="explore-card__media media-fallback-host">
+              <img src="./assets/images/index/cam-nang.jpg" alt="Cẩm nang du lịch Tam Chúc" class="explore-card__img" loading="lazy" decoding="async" data-fallback-label="index/cam-nang.jpg" />
+            </div>
+            <div class="explore-card__overlay" aria-hidden="true"></div>
+            <span class="explore-card__num">06</span>
+            <h3 class="explore-card__title" data-i18n="card.6.title">Cẩm nang du lịch</h3>
+            <p class="explore-card__desc" data-i18n="card.6.desc">
+              Tra cứu cấu trúc thông tin giá vé, giờ mở cửa, thời điểm thích hợp để tham quan và những mẹo du lịch hữu ích cho chuyến đi.
+            </p>
+            <span class="explore-card__cta">
+              <span data-i18n="explore.cta">Khám phá</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <!-- Thẻ 07 -->
+          <a href="./pages/check-in.html" class="explore-card explore-card--7 reveal-item" data-nav-link>
+            <div class="explore-card__media media-fallback-host">
+              <img src="./assets/images/index/check-in.jpg" alt="Những góc nhìn check-in đẹp tại Tam Chúc" class="explore-card__img" loading="lazy" decoding="async" data-fallback-label="index/check-in.jpg" />
+            </div>
+            <div class="explore-card__overlay" aria-hidden="true"></div>
+            <span class="explore-card__num">07</span>
+            <h3 class="explore-card__title" data-i18n="card.7.title">Check-in</h3>
+            <p class="explore-card__desc" data-i18n="card.7.desc">
+              Sáu góc nhìn đẹp nhất tại quần thể Tam Chúc cùng gợi ý bố cục, ánh sáng, trang phục và ứng xử nơi không gian tâm linh.
+            </p>
+            <span class="explore-card__cta">
+              <span data-i18n="explore.cta">Khám phá</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer dùng chung -->
+  <div id="site-footer-mount"></div>
+
+  <!-- Thư viện animation (có fallback tự động nếu mất mạng) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+
+  <!-- Mã nguồn JS cốt lõi -->
+  <script src="./js/data/content-vi.js" defer></script>
+  <script src="./js/data/content-en.js" defer></script>
+  <script src="./js/core/i18n.js" defer></script>
+  <script src="./js/core/layout.js" defer></script>
+  <script src="./js/core/navigation.js" defer></script>
+  <script src="./js/features/animations.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

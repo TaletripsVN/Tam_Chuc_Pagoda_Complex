@@ -1,0 +1,1413 @@
+/* ==========================================================================
+   TALETRIP – CHÙA TAM CHÚC | SPECIFIC PAGE LAYOUTS (MỤC 1 -> MỤC 7)
+   ========================================================================== */
+
+/* ---------- MỤC 1: CÂU CHUYỆN LỊCH SỬ ---------- */
+.archaeology-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+}
+
+.archaeology-highlight {
+  margin-top: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-stone-cream);
+  border-left: 3px solid var(--color-jade);
+  border-radius: var(--radius-sm);
+}
+
+.archaeology-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.archaeology-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 3 Thẻ câu chuyện tương tác */
+.story-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.story-trigger-card {
+  position: relative;
+  min-height: 430px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.75rem;
+  text-align: left;
+  color: #ffffff;
+  border: 1px solid rgba(198, 156, 83, 0.28);
+  isolation: isolate;
+  transition: transform var(--duration-base) var(--ease-heritage), border-color var(--duration-fast) ease;
+}
+
+.story-trigger-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-gold);
+}
+
+.story-trigger-card__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.story-trigger-card__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.72);
+  transition: transform 800ms var(--ease-heritage);
+}
+
+.story-trigger-card:hover .story-trigger-card__bg img {
+  transform: scale(1.07);
+}
+
+.story-trigger-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(15, 31, 26, 0.1) 0%, rgba(15, 31, 26, 0.92) 100%);
+}
+
+.story-trigger-card__num {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--color-gold-light);
+  margin-bottom: 0.4rem;
+}
+
+.story-trigger-card__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 0.55rem;
+}
+
+.story-trigger-card__teaser {
+  display: block;
+  font-size: var(--text-sm);
+  color: rgba(245, 242, 235, 0.84);
+  margin-bottom: 1.15rem;
+}
+
+.archeology-note {
+  border-radius: var(--radius-sm);
+}
+
+.img-focus-legend {
+  object-position: center 45%;
+}
+
+.timeline-node__media--certificate {
+  background-color: #13251e;
+}
+
+.timeline-node__media--certificate img {
+  object-fit: contain;
+  padding: 0.45rem;
+}
+
+.story-trigger-card__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+}
+
+/* 2 Thẻ cạnh nhau: Sử liệu vs Truyền thuyết */
+.dual-memory-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem;
+}
+
+.memory-card {
+  position: relative;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  color: #ffffff;
+  isolation: isolate;
+  border: 1px solid rgba(198, 156, 83, 0.35);
+}
+
+.memory-card__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.memory-card__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memory-card--history .memory-card__bg img {
+  filter: sepia(0.28) contrast(1.06) brightness(0.32);
+}
+
+.memory-card--legend .memory-card__bg img {
+  filter: saturate(1.25) brightness(0.34);
+}
+
+.memory-card--history::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(155deg, rgba(16, 42, 36, 0.86) 0%, rgba(12, 26, 22, 0.94) 100%);
+}
+
+.memory-card--legend::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(155deg, rgba(58, 39, 25, 0.84) 0%, rgba(22, 28, 36, 0.92) 100%);
+}
+
+.memory-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 1.3rem + 0.8vw, 2.1rem);
+  color: var(--color-gold-light);
+  margin-bottom: 0.65rem;
+}
+
+.memory-card__lead {
+  font-size: var(--text-sm);
+  color: rgba(245, 242, 235, 0.86);
+  margin-bottom: 1.25rem;
+}
+
+.memory-card__list {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.memory-card__list li {
+  position: relative;
+  padding-left: 1.35rem;
+  font-size: var(--text-sm);
+  color: #f5f2eb;
+}
+
+.memory-card__list li::before {
+  content: '◆';
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  font-size: 0.65rem;
+  color: var(--color-gold);
+}
+
+/* 4 Thẻ Giá trị di sản */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.35rem;
+}
+
+.value-card {
+  padding: 1.75rem 1.5rem;
+  background-color: var(--color-stone-cream);
+  border: 1px solid var(--color-stone-border);
+  border-top: 3px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-soft);
+}
+
+.value-card__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--color-jade-soft);
+  color: var(--color-jade);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.value-card__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--color-moss-deep);
+  margin-bottom: 0.55rem;
+}
+
+.value-card__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+/* ---------- MỤC 2: KHÁM PHÁ ĐỊA DANH (7 bố cục riêng biệt không lặp lại) ---------- */
+.landmark-nav-strip {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 50;
+  background: rgba(250, 248, 244, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-stone-border);
+  padding-block: 0.75rem;
+}
+
+.landmark-nav-strip__list {
+  display: flex;
+  gap: 0.65rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.landmark-nav-strip__list::-webkit-scrollbar {
+  display: none;
+}
+
+.landmark-pill {
+  flex: 0 0 auto;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid var(--color-stone-border);
+  background: #ffffff;
+  color: var(--color-wood-dark);
+  transition: all var(--duration-fast) ease;
+}
+
+.landmark-pill:hover {
+  border-color: var(--color-jade);
+  color: var(--color-jade);
+}
+
+.landmark-en {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-jade);
+  margin-bottom: 0.35rem;
+}
+
+.content-section--dark .landmark-en {
+  color: var(--color-gold-light);
+}
+
+.landmark-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 1.45rem + 1.5vw, 2.85rem);
+  line-height: 1.15;
+  margin-bottom: 0.4rem;
+}
+
+.landmark-tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--text-lg);
+  color: var(--color-wood);
+  margin-bottom: 1.35rem;
+}
+
+.content-section--dark .landmark-tagline {
+  color: var(--color-gold-light);
+}
+
+.landmark-meta-box {
+  margin-top: 1.5rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: var(--radius-sm);
+  background: rgba(30, 107, 99, 0.07);
+  border: 1px solid rgba(30, 107, 99, 0.2);
+}
+
+.content-section--dark .landmark-meta-box {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(198, 156, 83, 0.28);
+}
+
+.landmark-meta-box h4 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-jade);
+  margin-bottom: 0.65rem;
+}
+
+.content-section--dark .landmark-meta-box h4 {
+  color: var(--color-gold-light);
+}
+
+.landmark-meta-box ul {
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.45rem;
+  font-size: var(--text-sm);
+  margin-bottom: 1rem;
+}
+
+.landmark-tip {
+  padding-top: 0.85rem;
+  border-top: 1px dashed rgba(198, 156, 83, 0.4);
+  font-size: var(--text-sm);
+}
+
+.landmark-zoom-btn {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 3;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: rgba(15, 31, 26, 0.78);
+  color: #ffffff;
+  border: 1px solid rgba(198, 156, 83, 0.45);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.landmark-zoom-btn:hover {
+  background: var(--color-gold);
+  color: var(--color-moss-deep);
+}
+
+/* 1. Điện Tam Thế: Banner rộng + 2 cột nổi phía dưới */
+.lm-tam-the__banner {
+  position: relative;
+  aspect-ratio: 21 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 2.25rem;
+}
+
+.lm-tam-the__banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lm-tam-the__cols {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* 2. Điện Pháp Chủ: Split-screen 50/50 lệch tầng */
+.lm-phap-chu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+}
+
+.lm-phap-chu__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-elevated);
+}
+
+.lm-phap-chu__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 3. Điện Quan Âm: Editorial Centerpiece tĩnh lặng */
+.lm-quan-am {
+  max-width: 920px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.lm-quan-am__frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-block: 1.75rem;
+  border: 1px solid var(--color-gold);
+}
+
+.lm-quan-am__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lm-quan-am .landmark-meta-box {
+  text-align: left;
+}
+
+/* 4. Chùa Ngọc: Nền tối núi cao + ảnh dọc kết hợp ngang */
+.lm-chua-ngoc {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+}
+
+.lm-chua-ngoc__media {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(198, 156, 83, 0.35);
+}
+
+.lm-chua-ngoc__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 5. Vườn Cột Kinh: Nhịp cột dọc song song */
+.lm-cot-kinh {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.lm-cot-kinh__pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.lm-cot-kinh__pillar-img {
+  position: relative;
+  aspect-ratio: 3 / 5;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.lm-cot-kinh__pillar-img:nth-child(2) {
+  transform: translateY(1.75rem);
+}
+
+.lm-cot-kinh__pillar-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 6. Đình Tam Chúc: Khung mộc bản truyền thống ấm áp */
+.lm-dinh {
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  background-color: var(--color-stone-cream);
+  border: 2px solid rgba(92, 61, 46, 0.25);
+  border-radius: var(--radius-md);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.lm-dinh__media {
+  position: relative;
+  aspect-ratio: 16 / 11;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.lm-dinh__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 7. Hồ Lục Nhạc: Panorama toàn chiều rộng */
+.lm-ho-luc-nhac__pano {
+  position: relative;
+  aspect-ratio: 21 / 8;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.lm-ho-luc-nhac__pano img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- MỤC 3: VĂN HÓA ---------- */
+.culture-symbols-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.culture-symbol-card {
+  position: relative;
+  min-height: 340px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.85rem;
+  color: #ffffff;
+  isolation: isolate;
+}
+
+.culture-symbol-card__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.culture-symbol-card__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.72);
+  transition: transform 800ms var(--ease-heritage);
+}
+
+.culture-symbol-card:hover .culture-symbol-card__bg img {
+  transform: scale(1.06);
+}
+
+.culture-symbol-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(15, 31, 26, 0.1) 0%, rgba(15, 31, 26, 0.9) 100%);
+}
+
+.culture-symbol-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--color-gold-light);
+  margin-bottom: 0.4rem;
+}
+
+/* Biểu tượng tương tác Phật giáo */
+.buddhism-interactive {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2rem;
+  align-items: stretch;
+  margin-top: 2rem;
+}
+
+.buddhism-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.buddhism-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.05rem 1.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-stone-border);
+  background: #ffffff;
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-wood-dark);
+  transition: all var(--duration-fast) ease;
+}
+
+.buddhism-tab-btn.is-active,
+.buddhism-tab-btn:hover {
+  background: var(--color-moss-deep);
+  color: var(--color-gold-light);
+  border-color: var(--color-gold);
+}
+
+.buddhism-panel {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.75rem;
+  align-items: center;
+  padding: 1.75rem;
+  background: #ffffff;
+  border: 1px solid var(--color-stone-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.buddhism-panel__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.buddhism-panel__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Tín ngưỡng thờ Mẫu - Ảnh Đền Mẫu làm nền chính + khung nổi bật */
+.mother-goddess-showcase {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-height: 540px;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  isolation: isolate;
+}
+
+.mother-goddess-showcase__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.mother-goddess-showcase__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.76);
+}
+
+.mother-goddess-card {
+  max-width: 720px;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background: rgba(15, 31, 26, 0.9);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(198, 156, 83, 0.5);
+  border-radius: var(--radius-md);
+  color: var(--color-text-light);
+}
+
+/* 2 Lễ hội tách riêng biệt */
+.festivals-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.festival-card {
+  background: var(--color-stone-cream);
+  border: 1px solid var(--color-stone-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.festival-card__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+}
+
+.festival-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.festival-card__date {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 0.9rem;
+  padding: 0.38rem 0.85rem;
+  background: var(--color-moss-deep);
+  color: var(--color-gold-light);
+  border: 1px solid rgba(198, 156, 83, 0.45);
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.festival-card__body {
+  padding: 1.75rem;
+  flex: 1;
+}
+
+/* Vesak 2019 - 4 thẻ hình ảnh */
+.vesak-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.vesak-card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.35rem;
+  color: #ffffff;
+  isolation: isolate;
+}
+
+.vesak-card__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.vesak-card__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms var(--ease-heritage);
+}
+
+.vesak-card:hover .vesak-card__bg img {
+  transform: scale(1.07);
+}
+
+.vesak-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, transparent 35%, rgba(15, 31, 26, 0.92) 100%);
+}
+
+/* Văn hóa cộng đồng & Quy tắc ứng xử */
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.community-item {
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid var(--color-stone-border);
+  border-radius: var(--radius-sm);
+}
+
+.etiquette-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  list-style: none;
+}
+
+.etiquette-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 1.15rem 1.35rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(198, 156, 83, 0.25);
+  border-radius: var(--radius-sm);
+}
+
+.etiquette-num {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-gold-light);
+}
+
+/* ---------- MỤC 4: ẨM THỰC (Food Travel Experience) ---------- */
+.food-intro-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: center;
+}
+
+.food-intro__lead {
+  color: var(--color-text-muted);
+  margin-bottom: 1.5rem;
+  max-width: 56ch;
+}
+
+.food-highlights {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.food-highlight-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem 1.1rem;
+  background: #ffffff;
+  border: 1px solid var(--color-stone-border);
+  border-left: 3px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  color: var(--color-wood-dark);
+}
+
+.food-highlight-pill__num {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-jade);
+}
+
+.food-intro__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-stone-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.food-intro__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.food-card {
+  background: var(--color-stone-cream);
+  border: 1px solid var(--color-stone-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--duration-base) var(--ease-heritage), box-shadow var(--duration-base) ease;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-elevated);
+}
+
+.food-card__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.food-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 750ms var(--ease-heritage);
+}
+
+.img-focus-bowl {
+  object-position: center 58%;
+}
+
+.food-card:hover .food-card__media img {
+  transform: scale(1.05);
+}
+
+.food-card__cat {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.34rem 0.75rem;
+  background: rgba(30, 107, 99, 0.9);
+  color: #ffffff;
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.food-card__price {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.4rem 0.85rem;
+  background: rgba(15, 31, 26, 0.88);
+  color: var(--color-gold-light);
+  border: 1px solid rgba(198, 156, 83, 0.45);
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.food-card__actions {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.food-card__actions .btn {
+  padding: 0.75rem 1.2rem;
+}
+
+.food-map-section {
+  margin-top: var(--section-space);
+}
+
+.food-card__body {
+  padding: 1.75rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.food-card__title {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  color: var(--color-moss-deep);
+}
+
+.food-card__row {
+  font-size: var(--text-sm);
+  color: var(--color-wood-dark);
+}
+
+.food-card__row strong {
+  color: var(--color-wood);
+}
+
+/* ---------- MỤC 5: ĐƯỜNG ĐI (Interactive Travel Hub) ---------- */
+.location-showcase {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: clamp(2rem, 4.5vw, 3.75rem);
+  align-items: start;
+}
+
+.location-cards-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.location-actions {
+  margin-top: 1.5rem;
+}
+
+.location-showcase__media {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-stone-border);
+  background: var(--color-moss-deep);
+  box-shadow: var(--shadow-soft);
+}
+
+.location-showcase__media img {
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  object-fit: cover;
+}
+
+.location-showcase__media figcaption {
+  padding: 0.9rem 1.25rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-light-muted);
+  border-top: 1px solid rgba(198, 156, 83, 0.2);
+}
+
+.guide-card__title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--color-moss-deep);
+  margin-bottom: 0.45rem;
+}
+
+.guide-card__text {
+  font-size: var(--text-sm);
+  color: var(--color-wood-dark);
+}
+
+.transport-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.35rem;
+}
+
+.transport-card {
+  padding: 1.6rem;
+  background: var(--color-stone-cream);
+  border: 1px solid var(--color-stone-border);
+  border-radius: var(--radius-md);
+}
+
+.transport-card--visual {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-soft);
+}
+
+.transport-card__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #eceae4;
+}
+
+.transport-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms var(--ease-heritage);
+}
+
+.transport-card__media--studio {
+  background: #ffffff;
+}
+
+.transport-card__media--studio img {
+  object-fit: contain;
+  padding: 0.5rem;
+}
+
+.transport-card--visual:hover .transport-card__media img {
+  transform: scale(1.04);
+}
+
+.transport-card__body {
+  padding: 1.35rem;
+  flex: 1;
+}
+
+.transport-card__body p {
+  font-size: var(--text-sm);
+}
+
+.transport-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--color-moss-deep);
+  margin-bottom: 0.55rem;
+}
+
+.travel-notes-block {
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+}
+
+.travel-notes-block .section-heading-block__title {
+  margin-bottom: 1.5rem;
+}
+
+.route-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  list-style: none;
+}
+
+.route-step {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(198, 156, 83, 0.25);
+  border-radius: var(--radius-sm);
+}
+
+.route-step__num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--color-gold-light);
+  margin-bottom: 0.45rem;
+}
+
+/* ---------- MỤC 6: CẨM NANG DU LỊCH ---------- */
+.guide-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.guide-card {
+  padding: 1.75rem;
+  background: var(--color-stone-cream);
+  border: 1px solid var(--color-stone-border);
+  border-radius: var(--radius-md);
+}
+
+.guide-card__badge {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  background: rgba(198, 156, 83, 0.16);
+  color: var(--color-wood);
+  border: 1px dashed var(--color-gold);
+  border-radius: 4px;
+}
+
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.35rem;
+}
+
+.time-card {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--color-stone-border);
+}
+
+.time-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+}
+
+.time-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.time-card__body {
+  padding: 1.25rem;
+}
+
+.time-card__title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--color-moss-deep);
+  margin-bottom: 0.4rem;
+}
+
+.time-card__desc {
+  font-size: var(--text-sm);
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.tip-card {
+  padding: 1.5rem;
+  background: var(--color-stone-cream);
+  border: 1px solid var(--color-stone-border);
+  border-radius: var(--radius-sm);
+}
+
+.tip-card--visual {
+  padding: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-soft);
+}
+
+.tip-card__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.tip-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms var(--ease-heritage);
+}
+
+.img-focus-portrait {
+  object-position: center 22%;
+}
+
+.tip-card--visual:hover .tip-card__media img {
+  transform: scale(1.05);
+}
+
+.tip-card__body {
+  padding: 1.35rem;
+  flex: 1;
+}
+
+.tip-card__desc {
+  font-size: var(--text-sm);
+  color: var(--color-wood-dark);
+}
+
+.tip-card__num {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: var(--color-jade);
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- MỤC 7: CHECK-IN (Masonry / Asymmetric Grid) ---------- */
+.checkin-masonry {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.5rem;
+}
+
+.checkin-item--1 { grid-column: span 7; min-height: 430px; }
+.checkin-item--2 { grid-column: span 5; min-height: 430px; }
+.checkin-item--3 { grid-column: span 4; min-height: 400px; }
+.checkin-item--4 { grid-column: span 4; min-height: 400px; }
+.checkin-item--5 { grid-column: span 4; min-height: 400px; }
+.checkin-item--6 { grid-column: span 12; min-height: 440px; }
+
+.checkin-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.75rem;
+  color: #ffffff;
+  cursor: zoom-in;
+  isolation: isolate;
+  border: 1px solid rgba(198, 156, 83, 0.28);
+}
+
+.checkin-card__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.checkin-card__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 850ms var(--ease-heritage);
+}
+
+.checkin-card:hover .checkin-card__bg img {
+  transform: scale(1.06);
+}
+
+.checkin-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(15, 31, 26, 0.08) 0%, rgba(15, 31, 26, 0.92) 100%);
+}
+
+.checkin-card__title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--color-gold-light);
+  margin-bottom: 0.45rem;
+}
+
+.checkin-card__tip {
+  margin-top: 0.55rem;
+  font-size: 0.84rem;
+  color: rgba(245, 242, 235, 0.9);
+  padding-top: 0.55rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Responsive cho toàn bộ các trang nội dung */
+@media (max-width: 1024px) {
+  .archaeology-grid,
+  .food-intro-grid,
+  .location-showcase,
+  .lm-tam-the__cols,
+  .lm-phap-chu,
+  .lm-chua-ngoc,
+  .lm-cot-kinh,
+  .lm-dinh,
+  .buddhism-interactive,
+  .buddhism-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid,
+  .vesak-grid,
+  .transport-grid,
+  .time-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-cards-grid,
+  .route-steps,
+  .guide-services-grid,
+  .tips-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .checkin-item--1,
+  .checkin-item--2,
+  .checkin-item--3,
+  .checkin-item--4,
+  .checkin-item--5,
+  .checkin-item--6 {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 768px) {
+  .story-cards-grid,
+  .dual-memory-grid,
+  .values-grid,
+  .culture-symbols-grid,
+  .festivals-split,
+  .vesak-grid,
+  .etiquette-list,
+  .food-grid,
+  .transport-grid,
+  .route-steps,
+  .guide-services-grid,
+  .time-grid,
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .checkin-item--1,
+  .checkin-item--2,
+  .checkin-item--3,
+  .checkin-item--4,
+  .checkin-item--5,
+  .checkin-item--6 {
+    grid-column: span 12;
+    min-height: 330px;
+  }
+
+  .lm-tam-the__banner,
+  .lm-ho-luc-nhac__pano {
+    aspect-ratio: 16 / 10;
+  }
+}
