@@ -58,7 +58,7 @@ window.TaleTripContentVI = {
     'hero.title': 'TAM CHÚC – MIỀN ĐẤT PHẬT GIỮA NON NƯỚC',
     'hero.subtitle': '“Một vùng đất – Nhiều lớp ký ức – Hành trình khám phá di sản.”',
     'hero.cta': 'BẮT ĐẦU KHÁM PHÁ',
-    'hero.ctaSecondary': 'Đọc lời chào mở đầu',
+    'hero.ctaSecondary': 'Lời chào mở đầu',
     'welcome.eyebrow': 'Lời chào mở đầu',
     'welcome.heading': 'Hành trình chạm vào miền di sản',
     'welcome.p1': 'Chào mừng bạn đến với Chùa Tam Chúc – miền đất Phật giữa non nước hữu tình.',
